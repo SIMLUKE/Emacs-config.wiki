@@ -1,5 +1,5 @@
 ### Hello !
-## This is a guide for how to use (and troubleshoot :( ) my config
+## This is a guide for how to use (and troubleshoot) my config
 In this you will find :
 
 - Lot's of keybindings, thanks emacs.
