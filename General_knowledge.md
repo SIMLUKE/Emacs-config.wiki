@@ -52,7 +52,7 @@ When doing `ctr-w` command: kill-region it cuts the selected text and puts it in
 
 When doing `ctr-y` command: yank it copies the last killed text
 
-[!IMPORTANT]
+>[!IMPORTANT]
 > Emacs "tty" does not send it's kill ring content to your system's clipboard, as such, you cannot access it !
 > This is different from emacs "gui" which does share it's content with your clipboard
 > Also, the kill ring is shared between different frames of a single instance
