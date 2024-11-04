@@ -11,16 +11,20 @@ If you are unfamiliar with emacs's base keybindings i would suggest reading this
 If you use my config, theses are set by default
 
 The most usefull are :
-1. `ctr-t` : opens file browser
-2. `ctr-c ctr-t` : change the file browser directory
-3. `ctr-c ctr-s` : change the file browser workspace
-4. `ctr-c ctr-e` : edit the file browser workspaces
-5. `ctr-c ctr-z` : create a file browser workspace
-6. `ctr-c ctr-d` : enter file manager mode
-7. `ctr-c r` : replace all string by another
-8. `ctr-c v` : allows copy in the vterm window
-9. `ctr-n` : opens a new tab
-10. `ctr-q` : close said tab
-11. `ctr-x t f` : looks for a file in the file browser
-12. `ctr-x t b` : bookmarks a file
-13. `ctr-x g` : git status of project
+* `ctr-t` : opens file browser
+* `ctr-c ctr-t` : change the file browser directory
+* `ctr-c ctr-s` : change the file browser workspace
+* `ctr-c ctr-e` : edit the file browser workspaces
+* `ctr-c ctr-z` : create a file browser workspace
+* `ctr-c ctr-d` : enter file manager mode
+* `ctr-c r` : replace all string by another
+* `ctr-n` : opens a new tab
+* `ctr-q` : close said tab
+* `ctr-x t f` : looks for a file in the file browser
+* `ctr-x t b` : bookmarks a file
+* `ctr-x g` : git gui interface
+* `ctr-c 2` : open vterm horizontally
+* `ctr-c 3` : open vterm vertically
+* `ctr-c v` : allows copy in the vterm window
+* `ctr-c y` : open a new terminal based on treemacs selected dir
+* `ctr-c a` : open a new terminal based on the current project
