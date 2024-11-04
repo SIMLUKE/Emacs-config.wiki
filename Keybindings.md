@@ -4,7 +4,7 @@ If you are unfamiliar with emacs's base keybindings i would suggest reading this
 
 ## Treemacs keybindings
 
-[Treemacs keybinds] (https://github.com/Alexander-Miller/treemacs?tab=readme-ov-file#default-keymaps)
+[Treemacs keybinds](https://github.com/Alexander-Miller/treemacs?tab=readme-ov-file#default-keymaps)
 
 ## My custom keybinds
 
